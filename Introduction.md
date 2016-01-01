@@ -12,7 +12,7 @@ OpenHandWrite is targeted particularly at researchers exploring the cognitive pr
 
 * Capture of zero-pressure pen traces. These occur when the pen hovers above the tablet surface, as in the case, for example, between words when producing continuous text.
 
-* An approach to segmentation and analysis based around identifying behaviourally meaningful units, rather than locating and counting pen-lifts ("pauses") over a particular threshold.
+* An approach analysis based around identifying behaviourally-meaningful pen trace segments, rather than on locating and counting pen-lifts over a particular threshold duration ("pauses").
 
 * Free and open source.
 
