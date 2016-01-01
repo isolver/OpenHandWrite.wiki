@@ -1,12 +1,14 @@
-OpenHandWrite is a suite of programs designed to provide behavioural scientists with tools for capturing and analysing pen movement. These programs provide...
-* Accurately timed capture of pen movement data from digitising tablets and similar devices, implemented within [PsychoPy] (http://www.psychopy.org/), a flexible experiment-builder environment.  
+###Overview
+OpenHandWrite is a suite of programs designed to provide behavioural scientists with tools for capturing and analysing pen movement. These programs provide accurately timed capture of pen movement data from digitising tablets and similar devices, and a markup and analysis tool that allows users to segment the pen trace into meaningful units (sentences, words, lines, strokes) and then computes by-segment summary statistics. OpenHandWrite comprises...
 
-* A markup and analysis tool that allows segmentation of the pen trace into meaningful units (sentences, words, lines, strokes) and computes by-segment summary statistics.
+**GetWrite** - a Wintab interface for PsychoPy, and template experiments.
+  
+**MarkWrite** - a segmentation and analysis GUI.
 
 OpenHandWrite is targeted particularly at researchers exploring the cognitive processes underlying written production, but could also be used to study drawing. It differs from existing solutions ([Ductus](http://link.springer.com/article/10.3758%2FBRM.42.1.326), [HandSpy](http://daar.up.pt/index.php/pt/handspy), [Eye and Pen](http://www.eyeandpen.net/?lng=en)) by bringing together the following features.
 * Pen sample timing makes uses a parallel event-handeling technology ([ioHub](http://www.psychopy.org/api/iohub.html)) that avoids quantising issues associated with windows swap and USB polling, therefore giving exceptionally accurate sample timing.
 
-* Integration into an existing fully-featured experiment development environment.
+* Integration into an existing flexible and fully-featured experiment development environment ([PsychoPy] (http://www.psychopy.org/)). 
 
 * Capture of zero-pressure pen traces. These occur when the pen hovers above the tablet surface, as in the case, for example, between words when producing continuous text.
 
@@ -15,7 +17,7 @@ OpenHandWrite is targeted particularly at researchers exploring the cognitive pr
 * Free and open source.
 
 ### Download and requirements
-MarkWrite v?? code and standalone executables (32 and 64 bit) can be found [here](https://github.com/isolver/MarkWrite/releases). The software requires Windows 7 or later and may run slowly on older or lower power machines. 
+MarkWrite v?? code and standalone executables (32 and 64 bit) can be found [here](https://github.com/isolver/MarkWrite/releases). The software requires Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see [add link to page](link))
 
 ###Licence and credits
 This version is being distributed for beta testing and use. It is open source and can be modified and distributed under the terms of the GNU General Public License. We think you'll find it useful, but it is distributed without any warranty and without even the implied warranty of merchantability (whatever that is) or fitness for purpose. 
