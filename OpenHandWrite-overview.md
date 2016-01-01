@@ -30,7 +30,7 @@ the GNU General Public License. We think you'll find it useful, but it is
 distributed without any warranty and without even the implied warranty of
 merchantability (whatever that is) or fitness for purpose. 
 
-Application design requirements where defined by [Guido Nottbusch](http://www.uni-potsdam.de/gsp-deutsch/prof-dr-guido-nottbusch.html) and Mark Torrance [ and implemented by Sol Simpson with funding from the School of Social Sciences, Nottingham Trent University, UK .
+Application design requirements where defined by [Guido Nottbusch](http://www.uni-potsdam.de/gsp-deutsch/prof-dr-guido-nottbusch.html) and [Mark Torrance](https://www.ntu.ac.uk/apps/staff_profiles/staff_directory/125084-0/26/Mark_Torrance.aspx) and implemented by [Sol Simpson](http://www.isolver-software.com/) with funding from the School of Social Sciences, Nottingham Trent University, UK and University of Potsdam, Germany.
 
 Download and requirements
 -------------------------
