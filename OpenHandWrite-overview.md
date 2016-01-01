@@ -14,22 +14,15 @@ OpenHandWrite is targeted particularly at researchers exploring the cognitive pr
 
 * Free and open source.
 
-**This version** is being distributed for beta testing and use. Feel free to pass on to other
-potential users, but please do not mass-advertise at this stage. Comments,
-suggestions and bug reports to both Sol Simpson (sol@isolver-software.com) and
-Mark Torrance (mark.torrance@ntu.ac.uk).
-
-It is open source and can be modified and distributed under the terms of
-the GNU General Public License. We think you'll find it useful, but it is
-distributed without any warranty and without even the implied warranty of
-merchantability (whatever that is) or fitness for purpose. 
-
-Application design requirements where defined by [Guido Nottbusch](http://www.uni-potsdam.de/gsp-deutsch/prof-dr-guido-nottbusch.html) and [Mark Torrance](https://www.ntu.ac.uk/apps/staff_profiles/staff_directory/125084-0/26/Mark_Torrance.aspx) and implemented by [Sol Simpson](http://www.isolver-software.com/) with funding from the School of Social Sciences, Nottingham Trent University, UK and University of Potsdam, Germany.
-
-Download and requirements
--------------------------
-
+### Download and requirements
 MarkWrite v?? code and standalone executables (32 and 64 bit) can be found [here](https://github.com/isolver/MarkWrite/releases). The software requires Windows 7 or later and may run slowly on older or lower power machines. 
+
+###Licence and credits
+This version is being distributed for beta testing and use. It is open source and can be modified and distributed under the terms of the GNU General Public License. We think you'll find it useful, but it is distributed without any warranty and without even the implied warranty of merchantability (whatever that is) or fitness for purpose. 
+
+Coding by [Sol Simpson](http://www.isolver-software.com/). Design by Sol, [Guido Nottbusch](http://www.uni-potsdam.de/gsp-deutsch/prof-dr-guido-nottbusch.html) and [Mark Torrance](https://www.ntu.ac.uk/apps/staff_profiles/staff_directory/125084-0/26/Mark_Torrance.aspx). Funding from the School of Social Sciences, Nottingham Trent University, UK and University of Potsdam, Germany.
+
+
 
 
 
