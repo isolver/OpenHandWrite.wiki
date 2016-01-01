@@ -1,1 +1,3 @@
-Welcome to the OpenHandWrite wiki!
+OpenHandWrite is a suite of programs designed to give behavioural researchers tools for capturing and analysing pen movement data. These programs provide...
+* Very accurately timed capture of pen movement data from digitising tablets and related devices  
+* a
