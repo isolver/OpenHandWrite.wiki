@@ -14,16 +14,10 @@ OpenHandWrite is targeted particularly at researchers exploring the cognitive pr
 
 * Free and open source.
 
-This version...
----------------
-
-...is being distributed for beta testing and use. Feel free to pass on to other
+**This version** is being distributed for beta testing and use. Feel free to pass on to other
 potential users, but please do not mass-advertise at this stage. Comments,
 suggestions and bug reports to both Sol Simpson (sol@isolver-software.com) and
 Mark Torrance (mark.torrance@ntu.ac.uk).
-
-Preamble
---------
 
 It is open source and can be modified and distributed under the terms of
 the GNU General Public License. We think you'll find it useful, but it is
