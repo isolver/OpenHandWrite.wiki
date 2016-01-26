@@ -31,7 +31,7 @@ editing.
 
 Shortcut keys
 -------------
-[] rewrite this section
+- [ ] rewrite this section
 
 Output
 ------
@@ -41,7 +41,7 @@ and by-segment output files.
 
 Typical coding session
 ----------------------
-[ ] Check and edit this section
+- [ ] Check and edit this section
 
 -   Open a data file.
 
