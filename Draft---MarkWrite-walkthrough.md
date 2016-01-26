@@ -4,7 +4,9 @@ Orientation
 The program has several windows, all of which can be resized, moved, and
 tabified. See image below.
 
-![MarkWrite Main Application Window](https://github.com/isolver/MarkWrite/blob/master/docs/markwrite_app_window.png)
+- [ ] Add new image
+
+![](https://github.com/isolver/OpenHandWrite/blob/master/docs/markwrite/markwrite_app_window.png)
 
 **Timeline** (top horizontal window) gives separate y and x plots against time.
 This is used to segment the text into periods for tagging. The blue region
