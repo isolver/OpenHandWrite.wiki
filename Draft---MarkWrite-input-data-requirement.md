@@ -1,5 +1,3 @@
-### Input
-
 MarkWrite will read in data from GetWrite (hdf5 files). 
 
 Mark write will also accept files from other programs. Currently it supports two formats:
