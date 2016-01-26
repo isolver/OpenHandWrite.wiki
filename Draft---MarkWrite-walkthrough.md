@@ -1,0 +1,76 @@
+Orientation
+-----------
+
+The program has several windows, all of which can be resized, moved, and
+tabified. See image below.
+
+![MarkWrite Main Application Window](https://github.com/isolver/MarkWrite/blob/master/docs/markwrite_app_window.png)
+
+**Timeline** (top horizontal window) gives separate y and x plots against time.
+This is used to segment the text into periods for tagging. The blue region
+bounded by vertical yellow lines is the currently selected segment. The selected
+segment can be moved and resized using the mouse or by using the shortcut keys
+described below
+
+**Spatial View** (central) shows how all or some of the text appeared on the
+page. The text in green corresponds to the segment that has been selected in the
+timeline. If the selected segment cannot be tagged (because it is already
+tagged, or because it cannot be nested within the currently selected parent
+segment) then it appears in red.
+
+**Selected Data** (right) shows a spatial view of just the current selection.
+
+Within any of these three windows: Left click and drag moves the view around.
+Right click and drag zooms. Double clicking in the current selection in the
+timeline zooms in on this selection.
+
+**Segment tree** (top left) lists the segment tags that you have created, in the
+form of a hierarchy. Single left click on a tag label selects that segment
+associated with that tag. Double clicking zooms to it. Right clicking allows tag
+editing.
+
+Shortcut keys
+-------------
+[] rewrite this section
+
+Output
+------
+
+File \> export (and toolbar buttons) allows creation of both by-sample (large)
+and by-segment output files. 
+
+Typical coding session
+----------------------
+[ ] Check and edit this section
+
+-   Open a data file.
+
+-   Select the first sentence in the text, either by dragging and expanding the
+    selection with mouse actions or, easier, using shortcut keys until you can
+    see that the whole sentence, and nothing else, is highlighted in the Spatial
+    View (and also appears in the Selected Data window).
+
+-   Click the tick in the tool bar or press ENTER and type a name for the tag
+    (e.g., "Sentence 1"). Sentence 1 now appears in the Tag Tree.
+
+-   Double-click on Sentence 1 in the Tag Tree to zoom in on just this part of
+    the text.
+
+-   Select the first word in the sentence. This can be done quickly by dragging
+    the end point of the selection to anywhere in the first word and then
+    CTRL+right.
+
+-   Tag this with the name of the first word ("The" perhaps). "The" will appear
+    as a Level 2 tag in the Tag Tree.
+
+-   Repeat for all words in the sentence. Use shortcut keys to substanially speed the process.
+
+-   You may (or may not) want to tag letters within each word. Repeat the
+    process above, but this time double click on "The" to make that the focus.
+    Select and label "T". This will appear as a Level 3 tag in the Tag Tree.
+
+-   You may (just possibly) want to isolate individual strokes within some or
+    all of the letters. Repeat the process to create stroke tags at Level 4.
+
+-   When you are finally finished, output both a by-sample data file and a
+    by-segment data file.
