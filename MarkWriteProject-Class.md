@@ -158,7 +158,7 @@ When a new project is created, the markwrite api searches for a file containing 
 
 ### Methods
 
-#### __init__(self, name=u'New', file_path=None, mwapp=None, tstart_cond_name=None, tend_cond_name=None)
+#### .__init__(self, name=u'New', file_path=None, mwapp=None, tstart_cond_name=None, tend_cond_name=None)
 
 Create a new project from a supported input source data file, or reopen a previously saved MarkWrite project.
 
@@ -180,7 +180,7 @@ Condition variable name for trial start times (hdf5 only).
 * **_tend_cond_name:_** basestring  
 Condition variable name for trial end times (hdf5 only).
 
-#### getNextUnitEndTime(self, unit_lookup_table, current_time, adjust_end_time=False)
+#### .getNextUnitEndTime(self, unit_lookup_table, current_time, adjust_end_time=False)
 Return the time of the last sample* contained within the next pen sample
 grouping unit relative to the project data time 'current_time'.
  
@@ -203,7 +203,7 @@ Time in sec.msec format.
 (time in sec.msec format)
 
 
-#### getNextUnitStartTime(self, unit_lookup_table, current_time)
+#### .getNextUnitStartTime(self, unit_lookup_table, current_time)
 Return the time of the first sample contained within the next pen sample
 grouping unit relative to current_time project data time.
  
@@ -223,7 +223,7 @@ Time in sec.msec format.
 Time in sec.msec format.
 
 
-#### getPrevUnitEndTime(self, unit_lookup_table, current_time, adjust_end_time=False)
+#### .getPrevUnitEndTime(self, unit_lookup_table, current_time, adjust_end_time=False)
 Return the time of the last sample* contained within the previous
 pen sample grouping unit relative to the project data time
 'current_time'.
@@ -248,7 +248,7 @@ Time in sec.msec format.
 (time in sec.msec format)
 
 
-#### getPrevUnitStartTime(self, unit_lookup_table, current_time)
+#### .getPrevUnitStartTime(self, unit_lookup_table, current_time)
 Return the time of the first sample contained within the previous
 pen sample grouping unit relative to current_time project data time.
  
@@ -268,7 +268,7 @@ Time in sec.msec format.
 Time in sec.msec format.
 
 
-#### getPenDataForTimePeriod(self, tstart, tend, pendata=None)
+#### .getPenDataForTimePeriod(self, tstart, tend, pendata=None)
 Given the pen samples ndarray 'pendata', return the sub-array that only
 contains samples with time >= tstart and <= tend.
 
@@ -281,7 +281,7 @@ contains samples with time >= tstart and <= tend.
 ndarray of dtype markwrite.file_io.markwrite_pendata_format
 
 
-#### getSeriesPeriodForTime(self, atime, positions='current')
+#### .getSeriesPeriodForTime(self, atime, positions='current')
 Find sample Series that occur relative to the `atime` param, a
 sec.msec time in the normalized project data time space.
  
@@ -305,7 +305,7 @@ Valid tokens are 'all', 'current', 'previous', 'next', or a list with >= 1 of th
 **_Returns:_** dict
 
 
-#### getSeriesForSample(self, sample_index)
+#### .getSeriesForSample(self, sample_index)
 Return a record from the series_boundaries ndarray for the sample
 Series that contains sample_index.
  
@@ -319,7 +319,7 @@ return None.
 Record / row from series_boundaries attribute, or None
 
 
-#### getPressedRunForSample(self, sample_index)
+#### .getPressedRunForSample(self, sample_index)
 Return a record from the run_boundaries ndarray for the sample
 Run that contains sample_index.
  
@@ -334,7 +334,7 @@ int (valid value range 0 : len(pendata)-1)
 Record / row from run_boundaries attribute, or None
 
 
-#### getStrokeForSample(self, sample_index)
+#### .getStrokeForSample(self, sample_index)
 Return a record from the stroke_boundaries ndarray for the pen Stroke
 that contains sample_index.
  
@@ -349,7 +349,7 @@ Valid value range 0 to len(pendata)-1.
  Record / row from stroke_boundaries attribute, or None
 
 
-#### getTrialConditionsForSample(self, sample)
+#### .getTrialConditionsForSample(self, sample)
 Returns the trial condition variable data for the given sample.
 None is returned if no trial condition variables were found for the
 given sample.
@@ -366,7 +366,7 @@ sample can be one of:
 **_Returns:_** ndarray or None
 
 
-#### save(self)
+#### .save(self)
 Save the project object to disk. The project is saved to the current
 project file path, overwriting the existing file.
 
@@ -374,7 +374,7 @@ project file path, overwriting the existing file.
 True if save was successful, False otherwise
 
 
-#### saveAs(self, tofile)
+#### .saveAs(self, tofile)
 Save the project object to disk using the file path specified by tofile.
  
 tofile must include the path and name for the project file. Relative
@@ -393,7 +393,7 @@ path to save project file
 True if save was successful, False otherwise
 
 
-#### toDict(self)
+#### .toDict(self)
 Return a dict representation of the project, suitable for
 serialization using packages like pickle. When a project is saved to a
 .mwp file, the return value of this method is what gets pickled as the
@@ -402,7 +402,7 @@ file contents.
 **_Returns:_** dict
 
 
-#### close(self)
+#### .close(self)
 Close the MarkWrite project. Attempts to leave project instance in a
 state that allows for clean GCing.
  
