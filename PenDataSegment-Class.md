@@ -20,7 +20,7 @@ PenDataSegment class is used when a segment is created within the MarkWrite App.
 
 If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
 
-**_Arguments:_**  
+_**Arguments:**_  
 * **_name:_** basestring  
 Name for the project.
 * **_pendata:_** ndarray  
@@ -200,7 +200,7 @@ This method should only be used by the MarkWrite GUI app.
 
 Calculates the first and last array indices in self.project.pendata that would be used for creating a segment with the uncorrected time range provided by starttime, endtime.
 
-**_Arguments:  
+_**Arguments:**_  
 - _**starttime:**_ float  
 - _**endtime:**_ float  
 args are times in sec.msec format
@@ -213,7 +213,7 @@ If no samples were found within the given time period, and empty list is returne
 #### .getChildIndex(self, segment)  
 Return the index of `segment` within the current segments children.
 
-**_Arguments:  
+_**Arguments:**_  
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** int
@@ -222,7 +222,7 @@ Return the index of `segment` within the current segments children.
 #### .hasChildren(self)  
 Return True if the current segment has >= 1 child segment.
 
-**_Arguments:  
+_**Arguments:**_  
 None
 
 **_Returns:_** bool
@@ -232,7 +232,7 @@ None
 Return True if the current segment is the top level, root, segment of the project.
 If True, then the current segment will equal the `project.segtree` object.
 
-**_Arguments:  
+_**Arguments:**_  
 None
 
 **_Returns:_** bool
@@ -241,7 +241,7 @@ None
 #### .getRoot(self)  
 Return the root segment for the project.
 
-**_Arguments:  
+_**Arguments:**_  
 None
 
 **_Returns:_** PenDataSegmentCategory
