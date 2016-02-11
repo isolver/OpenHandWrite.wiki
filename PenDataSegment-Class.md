@@ -20,7 +20,7 @@ PenDataSegment class is used when a segment is created within the MarkWrite App.
 
 If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
 
-**_ Arguments:_**  
+_**Arguments:**_  
 * **_name:_** basestring  
 Name for the project.
 * **_pendata:_** ndarray  
@@ -250,7 +250,7 @@ None
 #### .getLevelCount(self)  
 Return the maximum level depth in the project segment tree.
 
-**_ Arguments:_**      
+_**Arguments:**_      
 None
 
 **_Returns:_** int
@@ -261,7 +261,7 @@ Return a dict with all segment levels as the keys,
 and a list of all the PenDataSegments at a given level, 
 regardless of parent, as the dict values.
 
-**_ Arguments:_**    
+_**Arguments:**_    
 None
 
 **_Returns:_** dict
@@ -286,7 +286,7 @@ The definition of 'within' depends on each arg data type or kwarg name.
 #### .addChild(self, segment)  
 This method can only be used by the MarkWrite GUI app.
 
-**_ Arguments:_**    
+_**Arguments:**_    
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** None
@@ -295,7 +295,7 @@ This method can only be used by the MarkWrite GUI app.
 #### .removeChild(self, segment)  
 This method can only be used by the MarkWrite GUI app.
 
-**_ Arguments:_**  
+_**Arguments:**_  
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** None
@@ -304,7 +304,7 @@ This method can only be used by the MarkWrite GUI app.
 #### .hasChildren(self)  
 Return True if the current segment has >= 1 child segment.
 
-**_ Arguments:_**  
+_**Arguments:**_  
 None
 
 **_Returns:_** bool
