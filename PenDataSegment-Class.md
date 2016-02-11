@@ -6,7 +6,8 @@ When a user creates a Segment in the MarkWrite GUI App, a PenDataSegment is crea
 ___
 
 
-## class PenDataSegment 
+## class PenDataSegment   
+**Parent Class:** `PenDataSegmentCategory`
 
 PenDataSegment class is used to store a single segments information. 
 Other than the project's root segment, which is an instance of the parent PenDataSegmentCategory class, 
