@@ -12,7 +12,27 @@ PenDataSegment class is used to store a single segments information.
 Other than the project's root segment, which is an instance of the parent PenDataSegmentCategory class, 
 all segments within a project are instances of PenDataSegment.
 
+#### .__init__(self, name=None, pendata=None, parent=None, fulltimerange=None, id=None)  
+PenDataSegment class is used when a segment is created within the MarkWrite App.
+
+`pendata` is a slice from the `project.pendata` ndarray, containing only the samples that fall within the segments time period.
+
+If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
+
+###### Arguments:
+* **_name:_** basestring  
+Name for the project.
+* **_pendata:_** ndarray  
+A slice from the `project.pendata` ndarray, containing only the samples that fall within the segments time period.
+* **_parent:_** PenDataSegment  
+Proxy to the parent segment  
+* **_fulltimerange:_** [float, float]  
+Exact start and end times to use for the segment.
+* **_id:_** int  
+Segment id. id arg is only used when recreating segments from a saved .mpw file.
+
 ### Attributes \ Properties
+
 
 #### .name
 Name of the project.
@@ -48,6 +68,20 @@ the following fields:
 
 Since each pen sample is represented as an ndarray, pen sample fields
 can be accessed using the field name or an array index.
+
+**_Returns:_** 1D ndarray  
+Each element of array is a single pen sample, using dtype `markwrite.file_io.markwrite_pendata`
+
+
+#### .nonzeropressurependata  
+Return the pen samples contained within the segment time period where the samples pressure value is greater than 0.
+
+**_Returns:_** 1D ndarray  
+Each element of array is a single pen sample, using dtype `markwrite.file_io.markwrite_pendata`
+
+
+#### .zeropressurependata  
+Return the pen samples contained within the segment time period where the samples pressure value is equal to 0.
 
 **_Returns:_** 1D ndarray  
 Each element of array is a single pen sample, using dtype `markwrite.file_io.markwrite_pendata`
@@ -126,15 +160,21 @@ Return the current segment's level 1 parent.
 
 
 #### .starttime  
-Return the current segment's sec.msec start time. This will be equal to `self.pendata['time'][0]`.
+Return the current segment's sec.msec start time.
+Depending on app settings and other conditions when the segment was created, a segments starttime may not equal the segment's first sample time.
+
+`starttime` will always be `<= self.pendata['time'][0]`
 
 **_Returns:_** float  
 sec.msec time format
 
 
 #### .endtime  
-Return the current segment's sec.msec end time. This will be equal to `self.pendata['time'][-1]`.
+Return the current segment's sec.msec end time. 
 
+Depending on app settings and other conditions when the segment was created, a segments endtime may not equal the segment's last sample time.
+
+`endtime` will always be `>= self.pendata['time'][-1]`
 **_Returns:_** float  
 sec.msec time format
 
@@ -158,19 +198,6 @@ Return the number of pen samples that are contained in the segment.
 **_Returns:_** int
 
 
-#### .nonzeropressurependata  
-Return the pen samples contained within the segment time period where the samples pressure value is greater than 0.
-
-**_Returns:_** 1D ndarray  
-Each element of array is a single pen sample, using dtype `markwrite.file_io.markwrite_pendata`
-
-
-#### .zeropressurependata  
-Return the pen samples contained within the segment time period where the samples pressure value is equal to 0.
-
-**_Returns:_** 1D ndarray  
-Each element of array is a single pen sample, using dtype `markwrite.file_io.markwrite_pendata`
-
 
 ___________________________________________
 
@@ -192,25 +219,6 @@ ___________________________________________
 
 ### Methods
 
-#### .__init__(self, name=None, pendata=None, parent=None, fulltimerange=None, id=None)  
-PenDataSegment class is used when a segment is created within the MarkWrite App.
-
-`pendata` is a slice from the `project.pendata` ndarray, containing only the samples that fall within the segments time period.
-
-If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
-
-###### Arguments:
-* **_name:_** basestring  
-Name for the project.
-* **_pendata:_** ndarray  
-A slice from the `project.pendata` ndarray, containing only the samples that fall within the segments time period.
-* **_parent:_** PenDataSegment  
-Proxy to the parent segment  
-* **_fulltimerange:_** [float, float]  
-Exact start and end times to use for the segment.
-* **_id:_** int  
-Segment id. id arg is only used when recreating segments from a saved .mpw file.
-  
 #### .calculateTrimmedSegmentIndexBoundsFromTimeRange(self, starttime, endtime)  
 This method should only be used by the MarkWrite GUI app.
 
