@@ -3,4 +3,4 @@ ___
 [Introduction](https://github.com/isolver/OpenHandWrite/wiki/Introduction)  
 [WalkThrough (draft)](https://github.com/isolver/OpenHandWrite/wiki/Draft---MarkWrite-walkthrough)  
 ___
-API
+[API](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-API)
