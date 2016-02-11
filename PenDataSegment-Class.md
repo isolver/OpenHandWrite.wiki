@@ -200,7 +200,7 @@ This method should only be used by the MarkWrite GUI app.
 
 Calculates the first and last array indices in self.project.pendata that would be used for creating a segment with the uncorrected time range provided by starttime, endtime.
 
-###### Arguments: 
+###### Arguments:  
 - _**starttime:**_ float  
 - _**endtime:**_ float  
 args are times in sec.msec format
@@ -213,7 +213,7 @@ If no samples were found within the given time period, and empty list is returne
 #### .getChildIndex(self, segment)  
 Return the index of `segment` within the current segments children.
 
-###### Arguments: 
+###### Arguments:  
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** int
@@ -232,7 +232,7 @@ None
 Return True if the current segment is the top level, root, segment of the project.
 If True, then the current segment will equal the `project.segtree` object.
 
-###### Arguments: 
+###### Arguments:  
 None
 
 **_Returns:_** bool
@@ -241,7 +241,7 @@ None
 #### .getRoot(self)  
 Return the root segment for the project.
 
-###### Arguments: 
+###### Arguments:  
 None
 
 **_Returns:_** PenDataSegmentCategory
@@ -250,7 +250,7 @@ None
 #### .getLevelCount(self)  
 Return the maximum level depth in the project segment tree.
 
-###### Arguments:  
+###### Arguments:    
 None
 
 **_Returns:_** int
@@ -286,7 +286,7 @@ The definition of 'within' depends on each arg data type or kwarg name.
 #### .addChild(self, segment)  
 This method can only be used by the MarkWrite GUI app.
 
-###### Arguments: 
+###### Arguments:  
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** None
@@ -295,7 +295,7 @@ This method can only be used by the MarkWrite GUI app.
 #### .removeChild(self, segment)  
 This method can only be used by the MarkWrite GUI app.
 
-###### Arguments: 
+###### Arguments:  
 - _**segment:**_ PenDataSegment
 
 **_Returns:_** None
