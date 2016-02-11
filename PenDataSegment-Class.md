@@ -20,7 +20,7 @@ PenDataSegment class is used when a segment is created within the MarkWrite App.
 
 If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
 
-_**Arguments:**_  
+**_Arguments:_**  
 * **_name:_** basestring  
 Name for the project.
 * **_pendata:_** ndarray  
