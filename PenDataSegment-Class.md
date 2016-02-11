@@ -20,7 +20,7 @@ PenDataSegment class is used when a segment is created within the MarkWrite App.
 
 If `fulltimerange` arg is provided, the segments `starttime` , `endtime` properties equal fulltimerange[0] , fulltimerange[1], otherwise the segments `starttime` equals `self.pendata['time'][0]` and `self.endtime` equals `pendata['time'[-1]`.
 
-###### Arguments:
+###### Arguments:  
 * **_name:_** basestring  
 Name for the project.
 * **_pendata:_** ndarray  
@@ -32,10 +32,10 @@ Exact start and end times to use for the segment.
 * **_id:_** int  
 Segment id. id arg is only used when recreating segments from a saved .mpw file.
 
+
 ### Attributes \ Properties
 
-
-#### .name
+#### .name  
 Name of the project.
 
 **_Returns:_** basestring
@@ -45,7 +45,7 @@ A unique value identifying the segment.
 
 **_Returns:_** int
 
-#### .pendata
+#### .pendata  
 Property containing the pen samples contained within the segment's time range.
 Each element of the array is a single pen sample stored using
 a datatype defined in `markwrite.file_io.markwrite_pendata_format`, which has
@@ -105,11 +105,11 @@ The dtype of `.cond_vars` is dependent on the iohub condition variable table cre
 
 
 #### .children  
-        If the current segment has children, return them as a list of
-        PenDataSegment objects. Child segments are returned sorted
-        by segment start time.
+If the current segment has children, return them as a list of PenDataSegment objects. 
+Child segments are returned sorted by segment start time.
 
-**_Returns:_** list of PenDataSegment elements  
+**_Returns:_** list  
+list element type is PenDataSegment  
 
 
 #### .parent  
@@ -120,36 +120,29 @@ If current segment is root, parent will be None
 
 
 #### .project  
-        Return a proxy to the MarkWriteProject that the segment is part of.
-
+Return a proxy to the MarkWriteProject that the segment is part of.
 
 **_Returns:_** MarkWriteProject
 
 
 #### .path  
-        Return a list of segment names, representing the current segments
-        position within the project's segment hierarchy. The first element of
-        the path list is always the project's root segment name. The last
-        element of the path list is the current parent segment's name.
-
+Return a list of segment names, representing the current segment's position within the project segment hierarchy. 
+The first element of the path list is always the project's root segment name. The last element of the path list is the current parent segment's name.
 
 **_Returns:_** list  
 list elements will be of type basestring
 
 
 #### .tree  
-        Return a list of PenDataSegments. The first element of
-        the list is the parent of the current segment. The last
-        element of the list is always the root segment.
-
+Return a list of PenDataSegments. The first element of the list is the parent of the current segment. 
+The last element of the list is always the root segment.
 
 **_Returns:_** list  
 list elements will be of type PenDataSegment
 
 
 #### .level  
-        The number of parent segments to reach the root segment.
-        The root segment has level == 0.
+The number of parent segments to reach the root segment. The root segment has level == 0.
 
 **_Returns:_** int
 
@@ -162,8 +155,8 @@ Return the current segment's level 1 parent.
 
 #### .starttime  
 Return the current segment's sec.msec start time.
-Depending on app settings and other conditions when the segment was created, a segments starttime may not equal the segment's first sample time.
-
+Depending on app settings and other conditions when the segment was created, 
+a segments starttime may not equal the segment's first sample time.
 `starttime` will always be `<= self.pendata['time'][0]`
 
 **_Returns:_** float  
@@ -174,8 +167,8 @@ sec.msec time format
 Return the current segment's sec.msec end time. 
 
 Depending on app settings and other conditions when the segment was created, a segments endtime may not equal the segment's last sample time.
-
 `endtime` will always be `>= self.pendata['time'][-1]`
+
 **_Returns:_** float  
 sec.msec time format
 
@@ -198,24 +191,6 @@ Return the number of pen samples that are contained in the segment.
 
 **_Returns:_** int
 
-
-
-___________________________________________
-
-** ATTRIBUTE / PROPERTY TEMPLATE TEXT **
-
-#### .attribute_a  
-attribute_a comments
-
-**_Returns:_** some_return_type  
-return comments....
-
-#### .property_a  
-property_a  description
-
-**_Returns:_** some_return_type  
-return comments....
-___________________________________________
 ***
 
 ### Methods
