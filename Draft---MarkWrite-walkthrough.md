@@ -6,13 +6,13 @@ tabified. See image below.
 
 ![mw_screencap_velocity acc](https://cloud.githubusercontent.com/assets/3226576/12646474/443f3a18-c5c8-11e5-9299-e7b424a3afa9.png)
 
-**Timeline** (top horizontal window) gives separate y and x plots against time.
+**Timeline** (top right) gives separate y and x plots against time.
 This is used to segment the text into periods for tagging. The blue region
 bounded by vertical yellow lines is the currently selected segment. The selected
 segment can be moved and resized using the mouse or by using the shortcut keys
 described below
 
-**Spatial View** (central) shows how all or some of the text appeared on the
+**Spatial View** (bottom centre) shows how all or some of the text appeared on the
 page. The text in green corresponds to the segment that has been selected in the
 timeline. If the selected segment cannot be tagged (because it is already
 tagged, or because it cannot be nested within the currently selected parent
