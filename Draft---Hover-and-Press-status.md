@@ -13,11 +13,12 @@ time: 2.045 status: [HOVER, FIRST_HOVER]
 time: 2.053 status: [HOVER]
 time: 2.060 status: [HOVER]
 ```
-* FIRST_ENTER: pen recording restarts as pen comes into range. This marks the start of a "series".
-* FIRST_HOVER: pen recording restarts as pen comes into range and pen is not pressed.
-* HOVER: pen is within range (so location is recorded) but pressure = zero (so pen is lifted and not creating marks)
-* FIRST_PRESS: either FIRST_ENTER and pressure > 0 (very rare), or previous sample was HOVER and pressure > zero. This gives the start of an inking sequence or "run", where marks are being made by the pen.
-* PRESS: pressure > 0 - so pen is in contact with the tablet and making marks.
+* FIRST_ENTER: First pen sample reported when pen enters trackable surface / region. This marks the start of a "series".
+* FIRST_HOVER: First pen sample with pressure == 0 that either: is also FIRST_ENTER sample or is in a series and the previous sample's pressure > 0.
+* HOVER: Any pen sample with pressure == 0. This means the pen is within the trackable region of the digitizing surface but is not physically touching it. Not all digitizing pens provide samples with this state
+* FIRST_PRESS: Pen sample with pressure > 0 that either: is also a FIRST_ENTER sample or is in a series and the previous sample's pressure == 0.
+* PRESS: Any pen sample with pressure > 0. This means the pen is in physical contact with the tablet / digitizing surface.
+
 
 This status information is used internally by MarkWrite to permit selection actions for runs and series. They are also available in the internal pendata array and so can be used in computing variables to be output in custom reports.
 
