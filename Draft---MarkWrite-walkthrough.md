@@ -58,9 +58,7 @@ Typical coding session
 -   Double-click on Sentence 1 in the Tag Tree to zoom in on just this part of
     the text.
 
--   Select the first word in the sentence. This can be done quickly by dragging
-    the end point of the selection to anywhere in the first word and then
-    CTRL+right.
+-   Select the first word in the sentence. Try the various shortcut keys to establish the quickest way of doing this.
 
 -   Tag this with the name of the first word ("The" perhaps). "The" will appear
     as a Level 2 tag in the Tag Tree.
@@ -71,8 +69,9 @@ Typical coding session
     process above, but this time double click on "The" to make that the focus.
     Select and label "T". This will appear as a Level 3 tag in the Tag Tree.
 
--   You may (just possibly) want to isolate individual strokes within some or
+-   You may want to isolate individual strokes within some or
     all of the letters. Repeat the process to create stroke tags at Level 4.
 
--   When you are finally finished, output both a by-sample data file and a
-    by-segment data file.
+- Repeat for other sentences.
+
+-   When you are finally finished, output both a by-sample data file and a detailed by-segment report.
