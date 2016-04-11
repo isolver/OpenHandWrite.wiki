@@ -5,3 +5,4 @@
     * [API](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-API) 
 * [GetWrite](https://github.com/isolver/OpenHandWrite/wiki/GetWrite)
     * [Experiment-Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
+* [Technical Notes](https://github.com/isolver/OpenHandWrite/wiki/Technical-notes)
