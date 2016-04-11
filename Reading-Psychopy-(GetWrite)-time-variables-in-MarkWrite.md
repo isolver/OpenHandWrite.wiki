@@ -1,3 +1,5 @@
+The following is useful if creating custom reports in MarkWrite.
+
 The condition variable columns that should be treated as holding experiment times, and therefore should have their values normalized, are specified using the app setting "Experiment Time Condition Variables Filter". This setting can contain a string that is used to select cond. var. column names, logic used is same as "Start Time Options Filter" and "End Time Options Filter" app settings. 
 If cond vars selected by "Start Time Options Filter" and "End Time Options Filter" are found in "Experiment Time Condition Variables Filter" results, they are ignored, as they already have had their values normalized.
 Below is description of how filter str can be used for all three of these app settings.
