@@ -1,1 +1,0 @@
-Custom reports are available within the MarkWrite GUI and can also be created for batches of files. Creating new custom reports is achieved by adding a new ReportExporter subclass to \MarkWrite\customreports.py, following the examples already there. This will require some understanding of Python and Numpy, and of the markwrite pendata object.
