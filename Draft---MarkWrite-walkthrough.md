@@ -43,8 +43,6 @@ and by-segment output files.
 
 Typical coding session
 ----------------------
-- [ ] Check and edit this section
-
 -   Open a data file.
 
 -   Select the first sentence in the text, either by dragging and expanding the
