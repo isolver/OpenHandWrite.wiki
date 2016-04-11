@@ -1,3 +1,7 @@
+Input
+----------
+MarkWrite will [open files of various types](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-input-data-requirements). These include data collected using Eye and Pen and Handspy as well as data from GetWrite data capture programs.
+
 Orientation
 -----------
 
