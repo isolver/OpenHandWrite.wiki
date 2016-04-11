@@ -74,4 +74,4 @@ Typical coding session
 
 - Repeat for other sentences.
 
--   When you are finally finished, output both a by-sample data file and a detailed by-segment report.
+-   When you are finally finished, output both a by-sample data file and a [detailed by-segment report](https://github.com/isolver/OpenHandWrite/wiki/Detailed-Segment-Report)detailed by-segment report.
