@@ -37,7 +37,7 @@ Segmentation actions
 -------------
 ![segment arrow icons](https://github.com/isolver/OpenHandWrite/blob/master/docs/img/mw_selection_menu.PNG)
 
-Selecting text segments (or, more accurately, segments of the production timecourse) can also be achieved by a number of selection actions. These are available via the arrow icons in the top toolbar, and also by key stroke actions. Implementing these by keystroke makes the process of dividing text into segments quick and efficient. Hovering over the icon in the GUI gives you a description of the action and (in the bar at the bottom of the screen) of the associated key action.
+Selecting text segments (or, more accurately, segments of the production timecourse) can also be achieved by a number of selection actions. These are available via the arrow icons in the top toolbar, and also by key stroke actions. Implementing these by keystroke makes the process of dividing text into segments quick and efficient. Hovering over the icon in the GUI gives you a description of the action and (in the bar at the bottom of the screen) of the associated keys.
 
 Output
 ------
