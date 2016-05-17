@@ -3,7 +3,7 @@ OpenHandWrite is a suite of programs designed to provide behavioural scientists 
 
 [**GetWrite**](https://github.com/isolver/OpenHandWrite/wiki/GetWrite) - a Wintab interface for PsychoPy, and template experiments.
   
-[**MarkWrite**](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-Walkthrough)** - a segmentation and analysis GUI.
+[**MarkWrite**](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-Walkthrough) - a segmentation and analysis GUI.
 
 OpenHandWrite is targeted particularly at researchers exploring the cognitive processes underlying written production, but could also be used to study drawing. It differs from existing solutions ([Ductus](http://link.springer.com/article/10.3758%2FBRM.42.1.326), [HandSpy](http://daar.up.pt/index.php/pt/handspy), [Eye and Pen](http://www.eyeandpen.net/?lng=en)) by bringing together the following features.
 * Pen sample timing uses a parallel event-handeling technology ([ioHub](http://www.psychopy.org/api/iohub.html)) that avoids quantising issues associated with windows swap and USB polling, therefore giving very accurate sample timing and more or less no sample skipping.
