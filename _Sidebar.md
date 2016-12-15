@@ -1,6 +1,6 @@
 * [Home](https://github.com/isolver/OpenHandWrite/wiki)
 * [GetWrite](https://github.com/isolver/OpenHandWrite/wiki/GetWrite)
-    * [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-Wintab-Test)
+    * [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest)
     * [Experiment-Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
 * MarkWrite
     * [WalkThrough](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-Walkthrough) 
