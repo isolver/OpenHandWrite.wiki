@@ -10,11 +10,11 @@ A third kind of input device are smartpens (e.g. Anoto) and microdotted paper. T
 ## Using GetWrite
 There are currently three ways to collect handwriting data using GetWrite.
 
-1. wintabtest
+1. WintabTest
 1. [Experiment Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
-1. PsychoPy Builder
+1. PsychoPy Builder example
 
-[Wintabtest](https://github.com/isolver/OpenHandWrite/wiki/Running-Wintab-Test) is the simplest, yet least flexible way to collect data. If you just want a fullscreen window without any stimuli and ruling you can use wintabtest right out of the box.
+[WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-Wintab-Test) is the simplest, yet least flexible way to collect data. If you just want a fullscreen window without any stimuli and ruling you can use wintabtest right out of the box.
 
 The [Experiment Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template) can be used as is, but is meant as a showcase of what is possible by using the template. If you want to display visual and/or auditorial stimuli and collect data, you can take the Template, alter it in your desired way and run your experiment. In the future there will also be more templates based on this. For more information see the [Experiment Template page](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template).
 
