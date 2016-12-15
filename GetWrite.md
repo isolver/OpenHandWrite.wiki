@@ -10,7 +10,7 @@ A third kind of input device are smartpens (e.g. Anoto) and microdotted paper. T
 ## Using GetWrite
 There are currently three ways to collect handwriting data using GetWrite.
 
-1. WintabTest
+1. [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-Wintab-Test)
 1. [Experiment Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
 1. PsychoPy Builder example
 
