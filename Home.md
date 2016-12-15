@@ -17,7 +17,9 @@ OpenHandWrite is targeted particularly at researchers **exploring the cognitive 
 * Free and open source.
 
 ### Download and requirements
-OpenHandWrite as well as MarkWrite code and standalone executables (32 and 64 bit) can be found [here](https://github.com/isolver/MarkWrite/releases). The software requires Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see [add link to page](link))
+Full openHandWrite, which includes code for both GetWrite and MarkWrite plus a full WinPython distribution (necessary to permit running of the programs, but also gives you the necessary tools to develop the program yourself) can be found [here](https://github.com/isolver/MarkWrite/releases). We have also made available a packaged version of MarkWrite. Both are standalone and so do not need to be installed on your computer. Just download and unzip to a location to which you have write access. 
+
+The software requires Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see [add link to page](link))
 
 ###Licence and credits
 This version is being distributed for beta testing and use. It is open source and can be modified and distributed under the terms of the GNU General Public License. We think you'll find it useful, but it is distributed without any warranty and without even the implied warranty of merchantability (whatever that is) or fitness for purpose. 
