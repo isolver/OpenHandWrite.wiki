@@ -1,6 +1,6 @@
 Launch and Input
 ----------
-MarkWrite can be run by double-clicking MarkWriteApp.bat in the openHandWrite root directory (full distribution) or from ![](https://github.com/isolver/OpenHandWrite/blob/master/docs/img/markwrite_icon.png) in the stand-alone version of MarkWrite.
+MarkWrite can be run by double-clicking MarkWriteApp.bat in the openHandWrite root directory (full distribution) or by double-clicking ![markwrite_icon](https://github.com/isolver/OpenHandWrite/blob/master/docs/img/markwrite_icon.png) in the stand-alone version of MarkWrite.
 
 MarkWrite will [open files of various types](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-input-data-requirements). These include data collected using Eye and Pen and Handspy as well as data from GetWrite data capture programs.
 
