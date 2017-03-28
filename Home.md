@@ -21,7 +21,7 @@ Full openHandWrite, which includes code for both GetWrite and MarkWrite plus a f
 
 The software requires 64 bit versions of Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see details [here](https://github.com/isolver/OpenHandWrite/wiki/GetWrite))
 
-###Licence and credits
+### Licence and credits
 This version is being distributed for beta testing and use. It is open source and can be modified and distributed under the terms of the GNU General Public License. We think you'll find it useful, but it is distributed without any warranty and without even the implied warranty of merchantability (whatever that is) or fitness for purpose. 
 
 Coding by [Sol Simpson](http://www.isolver-software.com/). Design by Sol, [Guido Nottbusch](http://www.uni-potsdam.de/gsp-deutsch/prof-dr-guido-nottbusch.html) and [Mark Torrance](https://www.ntu.ac.uk/apps/staff_profiles/staff_directory/125084-0/26/Mark_Torrance.aspx). Funding from the School of Social Sciences, Nottingham Trent University, UK and University of Potsdam, Germany.
