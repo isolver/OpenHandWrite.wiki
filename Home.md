@@ -1,4 +1,4 @@
-###Overview
+### Overview
 OpenHandWrite is a suite of programs designed to provide behavioural scientists with **tools for capturing and analysing pen movement**. These programs provide accurately-timed capture of pen movement data from digitising tablets and tablet PCs, and a markup and analysis tool that allows users to manually segment the pen trace into meaningful units (sentences, words, lines, strokes) and then computes by-segment summary statistics. OpenHandWrite comprises...
 
 [**GetWrite**](https://github.com/isolver/OpenHandWrite/wiki/GetWrite) - a Wintab interface for PsychoPy, and template experiments.
