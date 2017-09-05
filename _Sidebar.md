@@ -1,4 +1,3 @@
-* [Contents](https://github.com/isolver/OpenHandWrite/wiki)
 * [Overview and Download](https://github.com/isolver/OpenHandWrite/wiki/Home)
 * [GetWrite](https://github.com/isolver/OpenHandWrite/wiki/GetWrite)
     * [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest)
