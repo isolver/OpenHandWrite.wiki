@@ -1,4 +1,5 @@
-* [Home](https://github.com/isolver/OpenHandWrite/wiki)
+* [Contents](https://github.com/isolver/OpenHandWrite/wiki)
+* [Overview and Download](https://github.com/isolver/OpenHandWrite/wiki/Overview-and-Download)
 * [GetWrite](https://github.com/isolver/OpenHandWrite/wiki/GetWrite)
     * [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest)
     * [Experiment-Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
