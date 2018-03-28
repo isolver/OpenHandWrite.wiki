@@ -2,7 +2,7 @@ The following gives definitions for variables in the Detailed Segment Report.
 
 Note that the extent to which these are meaningful will depend partly on how you collected your data and partly on the questions that you want to answer. It is a good idea to carefully check with some test data that results are meaningful. Please report issues related to this specific report to mark.torrance@ntu.ac.uk.
 
-Variables that relate to "hover" samples are of course only available if these samples are available in your raw data. This is not the case if you are analysing an .eptxyp (Eye and Pen) or Handspye xml file. For many uses they are also not particularly valuable. 
+Variables that relate to "hover" samples are of course only available if these samples are available in your raw data. This is not the case if you are analysing an .eptxyp (Eye and Pen) or Handspy xml file. For many uses they are also not particularly valuable. 
 
 variable name | description
 :----|:----
