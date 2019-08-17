@@ -4,6 +4,7 @@ Experiments are programmed simply by editing an excel file that can be found her
 
 The template can be used without any direct editing of Python code. However while GetWrite is still under active development the best place for detailed documentation is within the relevant scrips. To use the template, therefore, please see detailed information at the start of `\getwrite\experiments\ExperimentTemplate\run.py`. This is a text file that will open in any text editor.
 
+There are plans to substantially extend the functionality of the Experiment Template in Autumn 2019.
 
 
 
