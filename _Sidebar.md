@@ -5,6 +5,7 @@
 * MarkWrite
     * [WalkThrough](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-Walkthrough) 
     * [Reports](https://github.com/isolver/OpenHandWrite/wiki/Custom-Reports)
+    * [Settings](https://github.com/isolver/OpenHandWrite/wiki/Settings)
     * [API](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-API) 
 * [Download](https://github.com/isolver/MarkWrite/releases)
 * [Technical Notes](https://github.com/isolver/OpenHandWrite/wiki/Technical-notes)
