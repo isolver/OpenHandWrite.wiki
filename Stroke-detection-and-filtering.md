@@ -1,3 +1,5 @@
+*As of v0.4.7 this page is substantially out of date. MarkWrite now incorporate sophisticated stroke detection, and handwriting fluency analysis based on maximum velocity peaks. This currently awaits documentation in the meantime please contact the development team with specific questions.*
+
 Although it may not make a huge difference,  please check what app settings you are using:
 
 In Data Loading Section:
