@@ -3,3 +3,4 @@ Custom reports are available within the MarkWrite GUI and can also be created fo
 **Details of currently-available reports...**
 * [Detailed Segment Report](https://github.com/isolver/OpenHandWrite/wiki/Detailed-Segment-Report)
 This gives a range of measures for data that have been marked up within MarkWrite (with one row per segment).
+* **Sample Velocity and Curvature Stroke Parser Report.** This provides by-sample information about velocity and acceleration. This can then be processed externally to provide measures of production fluency for each segment (word, letter, letter-component) that the user has identified in their data. R scripts exist for this post-processing which we plan to make available at some point.
