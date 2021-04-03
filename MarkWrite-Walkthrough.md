@@ -51,7 +51,7 @@ Typical coding session
 ----------------------
 -   Open a [data file](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-input-data-requirements).
 
--   Change settings if required ![settings](https://github.com/isolver/OpenHandWrite/blob/master/docs/img/settings.png). If the image appears upside-down, Spatial View -> Invert Y Axis
+-   Change settings if required. If the image appears upside-down, Spatial View -> Invert Y Axis
 
 -   Select the first sentence in the text, either by dragging and expanding the
     selection with mouse actions or, easier, using shortcut keys until you can
