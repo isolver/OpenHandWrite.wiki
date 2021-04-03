@@ -1,4 +1,9 @@
-This WIKI is needs substantial updating, though is still useful. Current MarkWrite version is 0.4.7. and now includes a sophisticated and customizable stroke-detection algorithm.  
+### Download
+[Find the download page here](https://github.com/isolver/MarkWrite/releases). 
+
+The download gives you all that you need to develop experiments in GetWrite and then markup you data in MarkWrite. It includes a full WinPython distribution (necessary to permit running of the programs, but also gives you the necessary tools to develop the program yourself). There is nothing to install. Just download, place in a sensible location to which you have write access, and click bat files in the root directory to run (e.g. MarkWriteApp.bat for MarkWrite).
+
+The software requires 64 bit versions of Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see details [here](https://github.com/isolver/OpenHandWrite/wiki/GetWrite))
 
 ### Overview
 OpenHandWrite is a suite of programs designed to provide behavioural scientists with **tools for capturing and analysing pen movement**. These programs provide accurately-timed capture of pen movement data from digitising tablets and tablet PCs, and a markup and analysis tool that allows users to manually segment the pen trace into meaningful units (sentences, words, lines, strokes) and then computes by-segment summary statistics. OpenHandWrite comprises...
@@ -17,11 +22,6 @@ OpenHandWrite is targeted particularly at researchers **exploring the cognitive 
 * An approach to analysis based on identifying meaningful (typically linguistically meaningful) pen trace segments, rather than on locating and counting pen-lifts over a particular threshold duration ("pauses").
 
 * Free and open source.
-
-### Download and requirements
-Full openHandWrite, which includes code for both GetWrite and MarkWrite plus a full WinPython distribution (necessary to permit running of the programs, but also gives you the necessary tools to develop the program yourself) can be found [here](https://github.com/isolver/MarkWrite/releases). We have also made available a packaged version of MarkWrite, although this may not represent the most recent version. Both are standalone and so do not need to be installed on your computer. Just download, place in a sensible location to which you have write access, and click bat files in the root directory to run (e.g. MarkWriteApp.bat for MarkWrite).
-
-The software requires 64 bit versions of Windows 7 or later and may run slowly on older or lower power machines. Capture requires devices that make use of the [WinTab](http://www.wacomeng.com/windows/docs/WintabBackground.htm) driver / API. This includes all Wacom devices, plus several others (see details [here](https://github.com/isolver/OpenHandWrite/wiki/GetWrite))
 
 ### Licence and credits
 This version is being distributed for beta testing and use. It is open source and can be modified and distributed under the terms of the GNU General Public License. We think you'll find it useful, but it is distributed without any warranty and without even the implied warranty of merchantability (whatever that is) or fitness for purpose. 
