@@ -10,14 +10,12 @@ Capturing handwriting using GetWrite requires devices that make use of the WinTa
 A third kind of input device are smartpens (e.g. Anoto) and microdotted paper. These are not supported by GetWrite, however, existing data collected e.g. by [HandSpy](http://daar.up.pt/index.php/pt/handspy) can be analysed using the OpenHandWrite tool [MarkWrite](https://github.com/isolver/OpenHandWrite/wiki/MarkWrite-Walkthrough).
 
 ## Using GetWrite
-There are currently three ways to collect handwriting data using GetWrite.
+There are four ways to collect handwriting data using GetWrite.
 
-1. [WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest)
-1. [Experiment Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template)
-1. PsychoPy Builder example
-
-[WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest) is the simplest, yet least flexible way to collect data. If you just want a fullscreen window without any stimuli and ruling you can use wintabtest right out of the box.
+[WintabTest](https://github.com/isolver/OpenHandWrite/wiki/Running-WintabTest) is the simplest, yet least flexible way to collect data. If you just want a fullscreen window that will display what you write on the tablet, with not other stimulus display or experimental control, then you can use wintabtest right out of the box. This is also useful for checking that your tablet is working with the GetWrite interface.
 
 The [Experiment Template](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template) can be used as is, but is meant as a showcase of what is possible by using the template. If you want to display visual and/or auditorial stimuli and collect data, you can take the Template, alter it in your desired way and run your experiment. In the future there will also be more templates based on this. For more information see the [Experiment Template page](https://github.com/isolver/OpenHandWrite/wiki/GetWrite---Experiment-Template).
 
-Another way to set up an experiment is to use the PsychoPy Builder. The options for creating an experiment are manyfold but also need a longer period of vocational adjustment. Detailed instructions about this tool are on our to-do-list.
+Another way to set up an experiment is to use [PsychoPy Builder](https://www.psychopy.org/builder/builder.html). This gives you access to all of the PsychoPy functionality, including conditional branching, which is not supported by the Experiment Template. Two examples can be found in the [getwrite/experiments directory](https://github.com/isolver/OpenHandWrite/tree/master/distribution/getwrite/experiments). Tablets are not available as an input device within Builder (April, 2021) and so require some custom code. The examples show you how. Note that the version of PsychoPy used by GetWrite is several versions behind the current one. You should therefore launch Builder by running (double-clicking on) `PsychoPyBuilder.bat` in the OpenHandWrite root directory rather than any version that you may already have installed on your computer.
+
+Finally it is, of course, possible to code experiments directly using the PsychoPy libraries. This is only likely to be the preferred option for users who are already reasonably fluent in Python and prefer not to use the Builder GUI.
